@@ -1,4 +1,4 @@
-// IIT Jodhpur Feedback Auto-Filler - DYNAMIC WITH RANDOM LAST 2
+//Feedback Auto-Filler
 (async function() {
     'use strict';
     
@@ -231,7 +231,7 @@
     };
 
     // ============ MAIN EXECUTION ============
-    console.log('🚀 IIT Jodhpur Feedback Auto-Filler (DYNAMIC)\n');
+    console.log('🚀Feedback Auto-Filler\n');
     console.log('='.repeat(70));
     console.log(`Auto-Submit: ${CONFIG.autoSubmit ? '✅ ENABLED' : '❌ DISABLED'}`);
     console.log(`Selection: ✅ Random from LAST ${CONFIG.selectFromLast} options`);
